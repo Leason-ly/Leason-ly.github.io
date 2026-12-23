@@ -17,7 +17,7 @@ main:
   - title: "Online Simulation Data Augmentation for Testing and Optimizing Autonomous Driving Systems"
     authors: Yifan Tian, <strong>You Lu</strong> (corresponding author), Dingji Wang, Kun Zhang, Yufei Zhao, Bihuan Chen, Xin Peng
     conference_short: JoS
-    conference: Journal of Software <strong>(JoS)</strong> (in Chinese).
+    conference: Journal of Software <strong>(JoS)</strong>, 2026 (in Chinese).
     pdf: https://leason-ly.github.io/files/metaSim-JoS.pdf
     image: ./assets/img/metaSim.png
 
