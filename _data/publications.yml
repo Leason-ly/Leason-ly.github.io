@@ -48,6 +48,7 @@ main:
     conference: International Symposium on Software Testing and Analysis <strong>(ISSTA)</strong>, 2026.
     pdf: https://leason-ly.github.io/files/Poirot.pdf
     image: ./assets/img/Poirot.png
+    notes: ACM SIGSOFT Distinguished Paper Award
 
   - title: "AutoMerge: Search-Based Model Merging Framework for Effective Model Reuse"
     authors: <strong>You Lu</strong>, Jiyang Zhang, Bihuan Chen, Chaofeng Sha, Dingji Wang, Xin Peng
