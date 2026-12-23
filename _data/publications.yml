@@ -14,6 +14,12 @@ main:
     pdf: https://leason-ly.github.io/files/FlowScout-ICSE27.pdf
     image: ./assets/img/FlowScout.png
 
+  - title: "Engineering Construction of Trustworthy Agent Systems"
+    authors: Xin Peng, <strong>You Lu</strong>, Bihuan Chen
+    conference_short: CCF
+    conference: Computing Magazine of the CCF (计算), 2(11), pp. 11–17, 2026 (in Chinese).
+    article: https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202611004?viewType=HTML
+
   - title: "Online Simulation Data Augmentation for Testing and Optimizing Autonomous Driving Systems"
     authors: Yifan Tian, <strong>You Lu</strong> (corresponding author), Dingji Wang, Kun Zhang, Yufei Zhao, Bihuan Chen, Xin Peng
     conference_short: JoS

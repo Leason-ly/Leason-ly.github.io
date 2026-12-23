@@ -11,6 +11,8 @@
 ### 2026
 
 - **2026.12** 🎉 Our paper [**FlowScout**]({{ '/files/FlowScout-ICSE27.pdf' | relative_url }}) has been accepted to **ICSE 2027**!
+<!-- Issue-based publication news; this is not an acceptance date. -->
+- **2026.11** 🎉 Our article [**Engineering Construction of Trustworthy Agent Systems**](https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202611004?viewType=HTML) has been published in **Computing Magazine of the CCF**, 2026, issue 11!
 - **2026.10** 🎉 Our paper [**CoSafe**]({{ '/files/CoSafe-ICSE27.pdf' | relative_url }}) has been accepted to **ICSE 2027**!
 - **2026.10** 🎓 I received the **National Scholarship**!
 - **2026.06** 🎉 Our paper [**Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain**]({{ '/files/tosem-huang-llm.pdf' | relative_url }}) has been accepted by **TOSEM 2026**.
