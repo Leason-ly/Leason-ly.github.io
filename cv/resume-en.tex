@@ -1,0 +1,214 @@
+\documentclass[13pt]{resume}
+
+% English CV (XeLaTeX recommended)
+\usepackage{linespacing_fix}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{tabularx}
+
+\linespread{1.5}
+\emergencystretch=2em
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=cyan,
+    filecolor=magenta,
+    urlcolor=blue,
+}
+
+\begin{document}
+\pagenumbering{gobble}
+
+%====================
+% Personal Information
+%====================
+\MyName{You Lu}
+
+\vspace{10pt}
+\begingroup
+{
+\begin{tabularx}{0.6\textwidth}{@{}X@{}X@{}}
+Software Engineering Lab & Phone: (+86) 15380338027 \\
+Political Status: Non-affiliated & Email: \href{mailto:leasonly99@gmail.com}{leasonly99@gmail.com} \\
+Date of Birth: September 1999 & Homepage: \href{https://leason-ly.github.io/}{https://leason-ly.github.io/}
+\end{tabularx}
+}
+\endgroup
+
+% Photo (optional): put you.jpg under images/ (see resume.cls)
+\yourphoto{0.14}
+\vspace{-10pt}
+
+%================
+% Education
+%================
+\section{\textbf{Education}}
+
+\datedsubsection
+  {Fudan University, School of Computing and Intelligence Innovation}
+  {Aug 2022 -- Present}
+  {Ph.D. in Computer Science and Technology \quad Advisors: \textbf{Assoc. Prof. Bihuan Chen}, \textbf{Prof. Xin Peng}}
+
+\datedsubsection
+  {Soochow University, School of Computer Science and Technology (School of Software)}
+  {Sep 2018 -- Jul 2022}
+  {B.Eng. in Software Engineering \quad Advisor: \textbf{Assoc. Prof. Juncheng Jia}}
+
+%================
+% Research Interests / Summary
+%================
+\section{\textbf{Research Interests: AI System Engineering, SE4AI, AI4SE, Software Testing}}{
+\linespread{1.6}
+My research focuses on safety and reliability assurance for complex AI software systems.
+I study defect detection, behavior monitoring, and trustworthy assurance for large language model agents, autonomous driving systems, and AI-driven software systems in complex tasks and open environments through software testing, runtime monitoring, simulation testing, agent execution assurance, and automated optimization.
+This work aims to improve the execution reliability, safety, robustness, and controllability of intelligent systems.
+Over the past three years, I have published 13 papers in top-tier journals and conferences, including ICSE, ASE, FSE, ISSTA, TOSEM, and AAAI, with 3 first-author papers and 3 corresponding-author papers.
+I have received one ACM SIGSOFT Distinguished Paper Award.
+}
+
+%================
+% Selected Outputs
+%================
+\section{\textbf{Selected Publications}}
+
+\datedsubsection{\textbf{First-Author and Corresponding-Author Publications}}{}
+\begin{itemize}
+    \item Shuo Hao, \textbf{You Lu}, Yao Hou, Bihuan Chen, Mingfei Cheng, Kun Zhang, Xinyu Huang, Shenglin Bao, Xin Peng.
+    ``FlowScout: Execution-Guided Generation of Tool-Integrated Agentic Workflows.''
+    ICSE'27 (CCF-A, top-tier software engineering conference, corresponding author)
+
+    \item Yifan Tian, \textbf{You Lu}, Dingji Wang, Kun Zhang, Yufei Zhao, Bihuan Chen, Xin Peng.
+    ``Online Simulation Data Augmentation for Testing and Optimizing Autonomous Driving Systems.''
+    Journal of Software (in Chinese). (CCF-T1, top-tier software engineering journal, corresponding author)
+
+    \item \textbf{You Lu}, Dingji Wang, Kun Zhang, Bihuan Chen, Jiyan Zhang, Xin Peng.
+    ``Poirot: Automatic Root Cause Analysis of Safety Violations in ADS Simulation Testing via Hypothetical Reasoning.''
+    ISSTA'26. (CCF-A, top-tier software engineering conference)
+
+    \item \textbf{You Lu}, Yifan Tian, Kun Zhang, Dingji Wang, Bihuan Chen, Haowen Jiang, Qicai Chen, Kun Hu, Xin Peng.
+    ``DynNPC: Finding More Violations Induced by ADS in Simulation Testing via Dynamic NPC Behavior Generation.''
+    TOSEM'26. (CCF-A, top-tier software engineering journal)
+
+    \item Kaifeng Huang, Bihuan Chen, \textbf{You Lu}, Susheng Wu, Dingji Wang, Yiheng Huang, Haowen Jiang, Zhuotong Zhou, Junming Cao, Xin Peng.
+    ``Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain.''
+    TOSEM'26. (CCF-A, top-tier software engineering journal, corresponding author)
+
+    \item \textbf{You Lu}, Yifan Tian, Yuyang Bi, Bihuan Chen, Xin Peng.
+    ``DiaVio: LLM-Empowered Diagnosis of Safety Violations in ADS Simulation Testing.''
+    ISSTA'24. (CCF-A, top-tier software engineering conference)
+\end{itemize}
+% \vspace{-10pt}
+
+% \datedsubsection{\textbf{First-Author and Corresponding-Author Manuscripts Under Review}}{}
+% \begin{itemize}
+
+%     \item \textbf{You Lu}, Xinyu Huang, Yao Hou, Bihuan Chen, Kun Zhang, Shuo Hao, Shenglin Bao, Xin Peng.
+%     ``SkillSentry: Skill-Oriented Runtime Assurance for Reliable LLM Agent Execution.''
+%     Submitted to ICSE'27. (CCF-A, top-tier software engineering conference, corresponding author)
+
+%     \item \textbf{You Lu}, Kun Zhang, Mingfei Chen, Yao Hou, Kun Hu, Bihuan Chen, Xinyu Huang, Shuo Hao, Xin Peng.
+%     ``DocsChisel: Adaptive Tool Documentation Optimization Framework for LLM Agents.''
+%     Submitted to ICSE'26. (CCF-A, top-tier software engineering conference, corresponding author)
+
+%     \item Shuo Hao, \textbf{You Lu}, Yao Hou, Bihuan Chen, Mingfei Chen, Kun Zhang, Xinyu Huang, Shenglin Bao, Xin Peng.
+%     ``FlowScout: Execution-Guided Generation of Tool-Integrated Agentic Workflows.''
+%     Submitted to ICSE'26. (CCF-A, top-tier software engineering conference, corresponding author)
+
+%     \item \textbf{You Lu}, Jiyang Zhang, Bihuan Chen, Chaofeng Sha, Dingji Wang, Xin Peng.
+%     ``AutoMerge: Search-Based Model Merging Framework for Effective Model Reuse.''
+%     Submitted to TOSEM'26. (CCF-A, top-tier software engineering journal)
+% \end{itemize}
+% \vspace{-10pt}
+
+\datedsubsection{\textbf{Co-Author Publications}}{}
+\begin{itemize}
+    \item Dingji Wang, \textbf{You Lu}, Haowen Jiang, Yanggang Chen, Yuyang Bi, Bihuan Chen, Shenglin Bao, Xin Peng.
+    ``CoSafe: Cooperative Runtime Safety Assurance for Mixed-Traffic Autonomous Driving.''
+    ICSE'27. (CCF-A, top-tier artificial intelligence conference)
+
+    \item Haowen Jiang, Xinyu Huang, \textbf{You Lu}, Dingji Wang, Yiheng Cao, Chaofeng Sha, Xin Peng.
+    ``ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts.''
+    AAAI'26. (CCF-A, top-tier artificial intelligence conference)
+
+    \item Yuyang Bi, Junming Cao, \textbf{You Lu}, Bihuan Chen, Tianwei Gan, Dingji Wang, Xin Peng.
+    ``Understanding Performance Problems in CUDA Programs.''
+    FSE'26. (CCF-A, top-tier software engineering conference)
+
+    \item Dingji Wang, \textbf{You Lu}, Bihuan Chen, Shuo Hao, Haowen Jiang, Yifan Tian, Xin Peng.
+    ``Argus: Resilience Oriented Safety Assurance Framework for End-to-End ADSs.''
+    ASE'25. (CCF-A, top-tier software engineering conference)
+
+    \item Yiheng Huang, Wen Zheng, Susheng Wu, Bihuan Chen, \textbf{You Lu}, Zhuotong Zhou, Yiheng Cao, Xiaoyu Li, Xin Peng.
+    ``ProfMal: Detecting Malicious NPM Packages by the Synergy between Static and Dynamic Analysis.''
+    ASE'25. (CCF-A, top-tier software engineering conference)
+
+    \item Junming Cao, Xuwen Xiang, Mingfei Cheng, Bihuan Chen, Xinyan Wang, \textbf{You Lu}, Chaofeng Sha, Xiaofei Xie, Xin Peng.
+    ``RegTrieve: Reducing System-Level Regression Errors for Machine Learning Systems via Retrieval-Enhanced Ensemble.''
+    FSE'25. (CCF-A, top-tier software engineering conference)
+
+    \item Qicai Chen, Kun Hu, Sichen Gong, Bihuan Chen, Zikui Kong, Haowen Jiang, Bingkun Sun, \textbf{You Lu}, Xin Peng.
+    ``Structure-Aware, Diagnosis-Guided ECU Firmware Fuzzing.''
+    ISSTA'25. (CCF-A, top-tier software engineering conference)
+\end{itemize}
+% \vspace{-10pt}
+
+\datedsubsection{\textbf{Patents}}{}
+\begin{itemize}
+    \item Bihuan Chen; Dingji Wang; You Lu; Xin Peng; Wenyun Zhao (2025).
+    ``Resilience-Oriented Safety Assurance Method for End-to-End Autonomous Driving Systems.''
+    Published, Publication No.: CN121180243A.
+
+    \item Bihuan Chen; You Lu; Yifan Tian; Yuyang Bi; Xin Peng; Wenyun Zhao (2024).
+    ``Large-Language-Model-Based Method for Diagnosing Violations in Autonomous Driving Simulation Testing.''
+    Published, Publication No.: CN118349845A.
+\end{itemize}
+% \vspace{-20pt}
+
+%================
+% Research Projects
+%================
+\section{\textbf{Research Projects}}
+{
+\datedsubsection{\textbf{National Research Projects (Participant)}}{}
+\begin{itemize}
+    \item Construction Methods and Iterative Evolution of Vehicle-Road-Cloud Integrated End-to-End Autonomous Driving Functional Software. \\
+    \textbf{Key Program of the National Natural Science Foundation of China (NSFC)}
+    \item Human-AI Collaborative Construction and Evolution of Complex Intelligent Software Systems. \\
+    \textbf{Science and Technology Innovation 2030 -- ``New Generation Artificial Intelligence'' Major Project}
+\end{itemize}
+\datedsubsection{\textbf{Industry-Sponsored Projects (Project Lead)}}{}
+\begin{itemize}
+    \item Research on Agent-Based Embedded Software Development Technologies. \\
+    \textbf{The 32nd Research Institute of China Electronics Technology Group Corporation (CETC)}
+    \item State-Machine-Driven Synthesis of Dynamic Agent Workflows for Ascend Operator Generation and Optimization. \\
+    \textbf{Huawei Technologies Co., Ltd.}
+\end{itemize}
+}
+
+%================
+% Honors & Awards
+%================
+\section{\textbf{Honors \& Awards}}
+{
+\begin{itemize}
+    \item {National Scholarship} \hfill \textit{2026}
+    \item {Third Prize, CCF Software Research Achievement Prototype Competition} \hfill \textit{2025}
+    \item {Fudan University Academic Excellence Scholarship} \hfill \textit{2022, 2023, 2024, 2025}
+\end{itemize}
+}
+
+%================
+% Academic Service and Personal Interests
+%================
+\section{\textbf{Academic Service \& Personal Interests}}
+{
+\begin{itemize}
+    \item {Journal Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM), \textbf{CCF-A}} \hfill \textit{2026}
+    \item {Journal Reviewer, Journal of Software: Evolution and Process (TECS), \textbf{CCF-B}} \hfill \textit{2026}
+    \item {Journal Reviewer, Software: Practice and Experience (SPE), \textbf{CCF-B}} \hfill \textit{2026}
+    \item {Personal Interest: Badminton}
+\end{itemize}
+}
+
+\end{document}

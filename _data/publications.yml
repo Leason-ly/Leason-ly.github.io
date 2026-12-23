@@ -1,5 +1,26 @@
 main:
 
+  - title: "CoSafe: Cooperative Runtime Safety Assurance for Mixed-Traffic Autonomous Driving"
+    authors: Dingji Wang, <strong>You Lu</strong>, Haowen Jiang, Yanggang Chen, Yuyang Bi, Bihuan Chen, Shenglin Bao, Xin Peng
+    conference_short: ICSE
+    conference: International Conference on Software Engineering <strong>(ICSE)</strong>, 2027.
+    pdf: https://leason-ly.github.io/files/CoSafe-ICSE27.pdf
+    image: ./assets/img/CoSafe.png
+
+  - title: "FlowScout: Execution-Guided Generation of Tool-Integrated Agentic Workflows"
+    authors: Shuo Hao, <strong>You Lu</strong> (corresponding author), Yao Hou, Bihuan Chen, Mingfei Chen, Kun Zhang, Xinyu Huang, Shenglin Bao, Xin Peng
+    conference_short: ICSE
+    conference: International Conference on Software Engineering <strong>(ICSE)</strong>, 2027.
+    pdf: https://leason-ly.github.io/files/FlowScout-ICSE27.pdf
+    image: ./assets/img/FlowScout.png
+
+  - title: "Online Simulation Data Augmentation for Testing and Optimizing Autonomous Driving Systems"
+    authors: Yifan Tian, <strong>You Lu</strong> (corresponding author), Dingji Wang, Kun Zhang, Yufei Zhao, Bihuan Chen, Xin Peng
+    conference_short: JoS
+    conference: Journal of Software <strong>(JoS)</strong> (in Chinese).
+    pdf: https://leason-ly.github.io/files/metaSim-JoS.pdf
+    image: ./assets/img/metaSim.png
+
   - title: "DynNPC: Finding More Violations Induced by ADS in Simulation Testing via Dynamic NPC Behavior Generation"
     authors: <strong>You Lu</strong>, Yifan Tian, Kun Zhang, Dingji Wang, Bihuan Chen, Haowen Jiang, Qicai Chen, Kun Hu, Xin Peng
     conference_short: TOSEM

@@ -1,0 +1,177 @@
+\documentclass[13pt]{resume}
+% \usepackage{zh_CN-Adobefonts_external}
+\usepackage[fontset=fandol]{ctex}
+% Use the bundled font for characters absent from Fandol, such as 昇.
+\setCJKfallbackfamilyfont{\CJKrmdefault}[Path=fonts/zh_CN-Adobe/]{AdobeSongStd-Light.otf}
+\xeCJKsetup{AutoFallBack=true}
+
+\usepackage{linespacing_fix}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{setspace}
+% \setCJKmainfont{Noto Sans CJK SC}
+\linespread{1.5}
+\emergencystretch=2em
+\usepackage{tabularx}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=cyan,
+    filecolor=magenta,
+    urlcolor=blue,
+}
+% \newcommand{\datedsubsection}[3]{
+%   \vspace{0.5em}\noindent
+%   \begin{tabularx}{\linewidth}{@{} X r @{}}
+%     \textbf{#1} & \textit{#2} \\
+%     \multicolumn{2}{@{}l}{#3}
+%   \end{tabularx}
+%   \vspace{0.2em}
+% }
+
+\begin{document}
+\pagenumbering{gobble}
+
+%***"%"后面的所有内容是注释而非代码，不会输出到最后的PDF中
+%***使用本模板，只需要参照输出的PDF，在本文档的相应位置做简单替换即可
+%***修改之后，输出更新后的PDF，只需要点击Overleaf中的“Recompile”按钮即可
+
+%在大括号内填写其他信息，最多填写4个，但是如果选择不填信息，
+%那么大括号必须空着不写，而不能删除大括号。
+%\otherInfo后面的四个大括号里的所有信息都会在一行输出
+%如果想要写两行，那就用两次这个指令（\otherInfo{}{}{}{}）即可
+
+
+%***********个人信息**************
+\MyName{鲁~游}
+
+\vspace{10pt}
+% 正文部分
+\begingroup
+% \renewcommand{\arraystretch}{1.2}
+{
+\begin{tabularx}{0.6\textwidth}{@{}X@{}X@{}}
+软件工程实验室-AI系统工程      & 电话：(+86) 15380338027 \\
+政治面貌：群众         & 邮箱：\href{mailto:leasonly99@gmail.com}{leasonly99@gmail.com} \\
+出生日期：1999年9月      & 主页：\href{https://leason-ly.github.io/}{https://leason-ly.github.io/}
+\end{tabularx}
+}
+\endgroup
+
+%************照片**************
+%照片需要放到images文件夹下，名字必须是you.jpg，注意.jpg后缀（可以去resume.cls第101行处修改），如果不需要照片可以不添加此行命令
+%0.15的意思是，照片的宽度是页面宽度的0.15倍，调整大小，避免遮挡文字
+\yourphoto{0.14}
+\vspace{-10pt}
+%***********教育背景**************
+\section{\textbf{教育背景}}
+%***第一个大括号里的内容向左对齐，第二个大括号里的内容向右对齐
+%***\textbf{}括号里的字是粗体，\textit{}括号里的字是斜体
+\datedsubsection
+  {复旦大学，计算与智能创新学院}  % 参数1：机构信息
+  {2022.8--至今}     % 参数2：时间范围
+  {计算机科学与技术专业，博士 \quad 导师：\textbf{陈碧欢}~副教授, \textbf{彭鑫}~教授}  % 参数3：详细信息
+
+\datedsubsection
+  {苏州大学，计算机科学与技术学院（软件学院）}
+  {2018.9--2022.7}
+  {软件工程专业，学士 \quad 导师：\textbf{贾俊铖}~副教授}
+
+%***********过往经历**************
+\section{\textbf{研究方向：\textbf{AI系统工程，SE4AI，AI4SE，软件测试}}}{
+\linespread{1.6}
+研究内容聚焦于复杂 AI 软件系统的安全性与可靠性保障。通过软件测试、运行时监控、仿真测试、智能体执行保障与自动化优化等技术，研究大语言模型智能体、自动驾驶系统以及 AI 驱动软件系统在复杂任务和开放环境中的缺陷发现、行为监控与可信保障问题。相关工作旨在提升智能系统的执行可靠性、安全性、鲁棒性与可控性。近三年在 ICSE、ASE、FSE、ISSTA、TOSEM、AAAI 等顶级期刊和会议上发表论文 13 篇，其中第一作者论文 3 篇、通讯作者论文 3 篇。获 ACM SIGSOFT Distinguished Paper Award（杰出论文奖）1 次。
+}
+% \datedsubsection{\textbf{xxxx公司（实习）}，xx工程师}{2020.6 - 2020.9}
+% \Content
+% {针对xxxx，实时检测xxxx情况（主要负责人）。}
+% {研究xxx算法、xxxx算法以及两者的结合。}
+% {完成xxxx与xxx的结合，在xxxx，目前已上线使用。}
+
+% \datedsubsection{\textbf{xxx研究院（实习）}，xxxx实习生}{2020.1 - 2020.5}
+% \Content
+% {负责xxx项目，对xxx进行智能诊断。}
+% {搭建xxx网站，结合xxx，利用xxx，基于xxx实现xxx。}
+% {1.完成xxx；2.基于xxx，算法准确率在85\%左右。}
+
+% \datedsubsection{\textbf{xxx大学研究生课题}，xxx}{2018.3 - 至今}
+% \Content
+% {针对xxx的不足，研究一种基于xxx对xxx进行xxx的方法。}
+% {基于xxx建立xxx模型，使xxx，基于xxx，设计一种xxx。}
+% {1.建立了xxx，并在xxx得到了验证；2.对xxx，算法准确率在95\%以上；3.对xxx可以自主学习，从而xxx。}
+
+% \datedsubsection{\textbf{大学生创新创业项目}，xxx}{2016.3 - 2017.3}
+% \Content
+% {针对xxx，基于xxx，加入xx实现了xxx的功能（主要负责人）。}
+% {搭建xxx，利用xxx的输出，实现对xxx的控制。}
+% {1.实现了xxx；2.获得了xxx奖等荣誉。}
+
+\section{\textbf{代表成果}}
+
+\datedsubsection{\textbf{第一及通讯作者发表论文}}{}
+\begin{itemize}
+    \item Shuo Hao, \textbf{You Lu}, Yao Hou, Bihuan Chen, Mingfei Cheng, Kun Zhang, Xinyu Huang, Shenglin Bao, Xin Peng. ``FlowScout: Execution-Guided Generation of Tool-Integrated Agentic Workflows.'' ICSE'27. (CCF-A，软件工程顶会，通讯作者)
+    \item Yifan Tian, \textbf{You Lu}, Dingji Wang, Kun Zhang, Yufei Zhao, Bihuan Chen, Xin Peng. ``Online Simulation Data Augmentation for Testing and Optimizing Autonomous Driving Systems.'' 软件学报. (CCF-T1，软件工程顶刊，通讯作者)
+    \item \textbf{You Lu}, Dingji Wang, Kun Zhang, Bihuan Chen, Jiyan Zhang, Xin Peng. ``Poirot: Automatic Root Cause Analysis of Safety Violations in ADS Simulation Testing via Hypothetical Reasoning". ISSTA'26, (CCF-A，软件工程顶会)
+    \item \textbf{You Lu}, Yifan Tian, Kun Zhang, Dingji Wang, Bihuan Chen, Haowen Jiang, Qicai Chen, Kun Hu, Xin Peng. ``DynNPC: Finding More Violations Induced by ADS in Simulation Testing via Dynamic NPC Behavior Generation". TOSEM'26, (CCF-A，软件工程顶刊)
+    \item Kaifeng Huang, Bihuan Chen, \textbf{You Lu}, Susheng Wu, Dingji Wang, Yiheng Huang, Haowen Jiang, Zhuotong Zhou, Junming Cao, Xin Peng. ``Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain". TOSEM'26, (CCF-A，软件工程顶刊，通讯作者)
+    \item \textbf{You Lu}, Yifan Tian, Yuyang Bi, Bihuan Chen, Xin Peng. ``DiaVio: LLM-Empowered Diagnosis of Safety Violations in ADS Simulation Testing". ISSTA'24, (CCF-A，软件工程顶会)
+\end{itemize}
+
+% 与英文版一致，暂不展示待发表论文。
+% SkillSentry: Skill-Oriented Runtime Assurance for Reliable LLM Agent Execution.
+% DocsChisel: Adaptive Tool Documentation Optimization Framework for LLM Agents.
+% AutoMerge: Search-Based Model Merging Framework for Effective Model Reuse.
+
+\datedsubsection{\textbf{共同作者发表论文}}{}
+\begin{itemize}
+\item Dingji Wang, \textbf{You Lu}, Haowen Jiang, Yanggang Chen, Yuyang Bi, Bihuan Chen, Shenglin Bao, Xin Peng. ``CoSafe: Cooperative Runtime Safety Assurance for Mixed-Traffic Autonomous Driving.'' ICSE'27. (CCF-A，软件工程顶会)
+\item Haowen Jiang, Xinyu Huang, \textbf{You Lu}, Dingji Wang, Yiheng Cao, Chaofeng Sha, Xin Peng.  ``ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts". AAAI'26. (CCF-A，人工智能顶会)
+\item Yuyang Bi, Junming Cao, \textbf{You Lu}, Bihuan Chen, Tianwei Gan, Dingji Wang, Xin Peng. ``Understanding Performance Problems in CUDA Programs". FSE'26 (CCF-A，软件工程顶会)
+\item Dingji Wang, \textbf{You Lu}, Bihuan Chen, Shuo Hao, Haowen Jiang, Yifan Tian, Xin Peng. ``Argus: Resilience Oriented Safety Assurance Framework for End-to-End ADSs". ASE'25 (CCF-A，软件工程顶会)
+\item Yiheng Huang, Wen Zheng, Susheng Wu, Bihuan Chen, \textbf{You Lu}, Zhuotong Zhou, Yiheng Cao, Xiaoyu Li, Xin Peng. ``ProfMal: Detecting Malicious NPM Packages by the Synergy between Static and Dynamic Analysis". ASE'25 (CCF-A，软件工程顶会)
+\item Junming Cao, Xuwen Xiang, Mingfei Cheng, Bihuan Chen, Xinyan Wang, \textbf{You Lu}, Chaofeng Sha, Xiaofei Xie, Xin Peng. ``RegTrieve: Reducing System-Level Regression Errors for Machine Learning Systems via Retrieval-Enhanced Ensemble". FSE'25 (CCF-A，软件工程顶会)
+\item Qicai Chen, Kun Hu, Sichen Gong, Bihuan Chen, Zikui Kong, Haowen Jiang, Bingkun Sun, \textbf{You Lu}, Xin Peng. ``Structure-Aware, Diagnosis-Guided ECU Firmware Fuzzing". ISSTA'25 (CCF-A，软件工程顶会)
+\end{itemize}
+\datedsubsection{\textbf{发表专利}}{}
+\begin{itemize}
+\item 陈碧欢; 王定基; 鲁游; 彭鑫; 赵文耘(2025).面向韧性的端到端自动驾驶系统安全保障方法.已公开，公布号：CN121180243A.
+\item 陈碧欢; 鲁游; 田逸凡; 毕昱阳; 彭鑫; 赵文耘(2024).基于大语言模型的自动驾驶仿真测试违规诊断方法.已公开，公布号：CN118349845A.
+\end{itemize}
+\section{\textbf{科研项目}}
+{
+\datedsubsection{\textbf{参与国家纵向项目 2 项}}{}
+\begin{itemize}
+    \item 车路云一体化端到端自动驾驶功能软件构造方法与迭代演化 \\
+    \textbf{国家自然科学基金重点项目}
+    \item 基于人机协作的复杂智能软件系统构造与演化技术 \\
+    \textbf{科技创新2030—“新一代人工智能”重大项目}
+\end{itemize}
+\datedsubsection{\textbf{负责企业横向项目 2 项}}{}
+\begin{itemize}
+    \item 基于智能体的嵌入式软件开发技术研究 \\
+    \textbf{中国电子科技集团公司第三十二研究所}
+    \item 面向昇腾算子生成与优化的状态机驱动智能体动态工作流合成技术 \\
+    \textbf{华为技术有限公司}
+\end{itemize}
+}
+\section{\textbf{获奖经历}}
+{
+\begin{itemize}
+    \item 国家奖学金 \hfill \textit{2026}
+    \item {CCF 软件研究成果原型竞赛三等奖 \hfill \textit{2025}}
+    \item 复旦大学学业优秀奖学金 \hfill \textit{2022, 2023, 2024, 2025}
+\end{itemize}
+}
+\section{\textbf{学术兼职与个人爱好}}
+{
+\begin{itemize}
+    \item {期刊审稿, ACM Transactions on Software Engineering and Methodology (TOSEM), \textbf{CCF-A} \hfill \textit{2026}}
+    \item {期刊审稿, Journal of Software: Evolution and Process (TECS), \textbf{CCF-B} \hfill \textit{2026}}
+    \item {期刊审稿, Software: Practice and Experience (SPE), \textbf{CCF-B} \hfill \textit{2026}}
+    \item {个人爱好：羽毛球}
+\end{itemize}
+}
+
+
+\end{document}
