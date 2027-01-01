@@ -8,6 +8,10 @@
      User-confirmed months: MetaSim 2026-06; National Scholarship 2026-10;
      Poirot award notification 2026-06; prototype competition award 2025-12. -->
 
+### 2027
+
+- **2027.01** 🧩 I maintain [**AlloxOrg**](https://github.com/AlloxOrg), an open-source organization developing infrastructure for reliable AI-agent execution, including [**Allox OS**](https://github.com/AlloxOrg/allox-os), [**Allox CLI**](https://github.com/AlloxOrg/allox-cli), and [**FlowScout**](https://github.com/AlloxOrg/FlowScout).
+
 ### 2026
 
 - **2026.12** 🎉 Our paper [**FlowScout**]({{ '/files/FlowScout-ICSE27.pdf' | relative_url }}) has been accepted to **ICSE 2027**!
