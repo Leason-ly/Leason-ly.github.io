@@ -1222,3 +1222,215 @@ footer {
   .news-entry__tag--award { border-color: #65552f; color: #ebcb8b; background: #3b3322; }
   .news-entry__tag--project { border-color: #554572; color: #c6b0ed; background: #30283e; }
 }
+
+/* Recent updates terminal table */
+.recent-updates {
+  margin: 0 0 2.4rem;
+}
+
+.recent-updates__heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.65rem;
+}
+
+.recent-updates__dash {
+  color: #1672a3;
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.recent-updates__heading h2 {
+  margin: 0;
+  color: #263442;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.recent-updates__badge {
+  padding: 0.18rem 0.38rem;
+  border-radius: 2px;
+  color: #18734f;
+  background: #cfeedd;
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.recent-updates__rule {
+  height: 1px;
+  flex: 1;
+  margin-left: 0.25rem;
+  background: #dbe3ec;
+}
+
+.news-terminal {
+  overflow: hidden;
+  border: 1px solid #cbd8e2;
+  border-radius: 8px;
+  background: #f8fbfc;
+  box-shadow: 0 8px 22px rgba(63, 82, 101, 0.08);
+  color: #263442;
+}
+
+.news-terminal__rainbow {
+  height: 4px;
+  background: linear-gradient(90deg, #5ea8bd 0 7%, #e7aa5d 7% 14%, #c1889d 14% 21%, #80a7c6 21% 28%, #d78f93 28% 35%, #9bc3a3 35% 42%, #e2be69 42% 49%, #83b6c6 49% 56%, #b391b5 56% 63%, #cf8c98 63% 70%, #edb475 70% 77%, #92bba1 77% 84%, #85b6c9 84% 91%, #cb9db0 91% 100%);
+}
+
+.news-terminal__commandbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 35px;
+  padding: 0 10px;
+  border-bottom: 1px solid #cbd8e2;
+  background: #e8eef4;
+  color: #263442;
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.78rem;
+}
+
+.news-terminal__command { margin-left: 5px; }
+.news-terminal__prompt { color: #1672a3; }
+.news-terminal__clock { margin-left: auto; color: #b65d27; font-size: 0.73rem; }
+
+.news-terminal__session {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: 28px;
+  padding: 0 12px;
+  border-bottom: 1px solid #cbd8e2;
+  background: #dfe8f0;
+  color: #526579;
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.7rem;
+}
+
+.news-terminal__session-spacer { flex: 1; }
+.news-terminal__session strong { color: #263442; }
+
+.news-terminal__body {
+  padding: 0;
+  font-family: "Ubuntu Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+.news-table {
+  padding: 0 0.55rem;
+}
+
+.news-table__header,
+.news-table__row {
+  display: grid;
+  grid-template-columns: 110px 125px 72px minmax(0, 1fr) 130px 28px;
+  column-gap: 0.55rem;
+  align-items: start;
+}
+
+.news-table__header {
+  min-height: 35px;
+  padding: 0.65rem 0.1rem 0.35rem;
+  border-bottom: 1px solid #cbd8e2;
+  color: #356279;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.news-table__header span:nth-child(5),
+.news-table__header span:nth-child(6) { text-align: right; }
+
+.news-table__row {
+  min-height: 57px;
+  padding: 0.55rem 0.1rem;
+  border-bottom: 1px dotted #cbd8e2;
+}
+
+.news-table__row:last-child { border-bottom: 0; }
+.news-table__row > time { padding-top: 0.13rem; color: #a05c25; font-size: 0.78rem; white-space: nowrap; }
+.news-pid { padding-top: 0.13rem; color: #5c789c; font-size: 0.75rem; }
+
+.news-cat {
+  display: inline-block;
+  width: max-content;
+  margin-top: 0.05rem;
+  padding: 0.17rem 0.38rem;
+  border-radius: 2px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.news-cat--publication { color: #1477a0; background: #dbeef6; }
+.news-cat--award { color: #8f5d1c; background: #f5ead6; }
+.news-cat--release { color: #28734e; background: #dcefe4; }
+.news-cat--project { color: #684b9a; background: #eee6f8; }
+
+.news-memory { min-width: 0; }
+.news-memory > div { display: flex; align-items: baseline; gap: 0.35rem; min-width: 0; }
+.news-memory strong { overflow: hidden; color: #263442; font-size: 0.82rem; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
+
+.news-memory__label {
+  flex: 0 0 auto;
+  padding: 0.08rem 0.27rem;
+  border-radius: 2px;
+  font-size: 0.58rem;
+  font-weight: 700;
+}
+
+.news-memory__label--publication { color: #1477a0; background: #dbeef6; }
+.news-memory__label--award { color: #8f5d1c; background: #f5ead6; }
+.news-memory__label--release { color: #28734e; background: #dcefe4; }
+.news-memory__label--project { color: #684b9a; background: #eee6f8; }
+
+.news-memory p { margin: 0.2rem 0 0; color: #5c6f86; font-size: 0.73rem; line-height: 1.35; }
+.news-memory a, .news-links a { color: #1672a3; text-decoration: none; }
+.news-memory a:hover, .news-links a:hover { color: #0e4f73; text-decoration: underline; }
+
+.news-links {
+  padding-top: 0.13rem;
+  color: #1672a3;
+  font-size: 0.75rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.news-links a + a { margin-left: 0.25rem; }
+.news-add { padding-top: 0.13rem; color: #1672a3; font-size: 0.78rem; text-align: right; }
+
+.news-terminal__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0.8rem;
+  border-top: 1px solid #cbd8e2;
+  background: #e8eef4;
+  color: #28734e;
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.73rem;
+}
+
+.news-terminal__footer em { color: #91a0b1; font-style: normal; }
+
+@media (max-width: 720px) {
+  .news-terminal { overflow-x: auto; }
+  .news-terminal__commandbar, .news-terminal__session, .news-table, .news-terminal__footer { min-width: 860px; }
+  .recent-updates__heading h2 { font-size: 1.2rem; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .recent-updates__heading h2 { color: #e8edf4; }
+  .recent-updates__rule { background: #2a3948; }
+  .news-terminal { border-color: #2a3948; background: #17212b; }
+  .news-terminal__commandbar, .news-terminal__footer { border-color: #2a3948; background: #172235; color: #d8e1eb; }
+  .news-terminal__session { border-color: #2a3948; background: #202d3a; color: #9aaabd; }
+  .news-terminal__session strong { color: #e8edf4; }
+  .news-table__header { border-color: #3a495a; color: #9aaabd; }
+  .news-table__row { border-color: #3a495a; }
+  .news-table__row > time { color: #ebcb8b; }
+  .news-pid { color: #9cc9ff; }
+  .news-memory strong { color: #e8edf4; }
+  .news-memory p { color: #b1bdca; }
+  .news-memory a, .news-links a, .news-add { color: #9cc9ff; }
+}
