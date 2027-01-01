@@ -662,6 +662,7 @@ header {
 
 header .image.avatar {
   grid-row: 1 / span 8;
+  align-self: start;
   width: 104px;
   margin: 0;
 }
