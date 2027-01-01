@@ -14,6 +14,8 @@ My research focuses on reliable AI systems and the software engineering practice
 
 I am especially interested in the boundary between an agent's reasoning and the system that executes it. This includes how tools are selected, how state is stored and recovered, how failures are diagnosed, and how runtime monitors can keep autonomous systems within safe operating limits.
 
+Feel free to reach out if you would like to discuss research ideas, explore collaboration opportunities, talk about open positions, or exchange perspectives. I am always happy to connect with people who are interested in reliable AI systems and thoughtful new ideas.
+
 {% include_relative _includes/news.md %}
 
 {% include_relative _includes/featured-publications.md %}
