@@ -1,38 +1,179 @@
-<div id="news" class="news-section" markdown="1">
+<div id="news" class="news-section news-terminal">
+  <div class="news-terminal__bar" aria-hidden="true">
+    <span class="terminal-dot terminal-dot--red"></span>
+    <span class="terminal-dot terminal-dot--yellow"></span>
+    <span class="terminal-dot terminal-dot--green"></span>
+    <span class="news-terminal__title">news.log</span>
+    <span class="news-terminal__status">tail -f</span>
+  </div>
 
-## 🔥 News
+  <div class="news-terminal__body">
+    <div class="news-terminal__command"><span class="news-terminal__prompt">$</span> cat news.log <span class="news-terminal__cursor">▌</span></div>
 
-<!-- Acceptance announcement dates: https://chenbihuan.github.io/
-     FlowScout 2026-12-19; CoSafe 2026-10-21; LLM supply chain 2026-06-16;
-     DynNPC 2026-06-09; Poirot 2026-04-16; CUDA 2025-12-22;
-     ExpertAD 2025-11-08; Argus 2025-09-26; ProfMal 2025-08-14;
-     RegTrieve 2025-04-02; ECU fuzzing 2025-03-30.
-     User-confirmed months: MetaSim 2026-06; National Scholarship 2026-10;
-     Poirot award notification 2026-06; prototype competition award 2025-12. -->
+    <div class="news-terminal__stream">
+      <article class="news-entry">
+        <time datetime="2026-12">2026.12</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/FlowScout-ICSE27.pdf' | relative_url }}"><strong>FlowScout</strong></a> has been accepted to <strong>ICSE 2027</strong>.</p>
+        </div>
+      </article>
 
-### 2026
+      <article class="news-entry">
+        <time datetime="2026-12">2026.12</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--release">release</span><span>open source</span></div>
+          <p><a href="https://github.com/AlloxOrg/FlowScout"><strong>FlowScout</strong></a> is now open source.</p>
+        </div>
+      </article>
 
-- **2026.12** 🎉 Our paper [**FlowScout**]({{ '/files/FlowScout-ICSE27.pdf' | relative_url }}) has been accepted to **ICSE 2027**!
-- **2026.12** 🚀 The [**FlowScout**](https://github.com/AlloxOrg/FlowScout) implementation was open-sourced.
-<!-- Issue-based publication news; this is not an acceptance date. -->
-- **2026.11** 🎉 Our article [**Engineering Construction of Trustworthy Agent Systems**](https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202611004?viewType=HTML) has been published in **Computing Magazine of the CCF**, 2026, issue 11!
-- **2026.10** 🎉 Our paper [**CoSafe**]({{ '/files/CoSafe-ICSE27.pdf' | relative_url }}) has been accepted to **ICSE 2027**!
-- **2026.10** 🎓 I received the **National Scholarship**!
-- **2026.09** 🧩 I started [**AlloxOrg**](https://github.com/AlloxOrg), an open-source organization developing infrastructure for reliable AI-agent execution.
-- **2026.06** 🎉 Our paper [**Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain**]({{ '/files/tosem-huang-llm.pdf' | relative_url }}) has been accepted by **TOSEM 2026**.
-- **2026.06** 🎉 Our paper [**DynNPC**]({{ '/files/DynNPC.pdf' | relative_url }}) has been accepted by **TOSEM 2026**!
-- **2026.06** 🎉 Our work [**MetaSim**]({{ '/files/metaSim-JoS.pdf' | relative_url }}) has been accepted by **Journal of Software (2026)**.
-- **2026.06** 🏆 Our paper [**Poirot**]({{ '/files/Poirot.pdf' | relative_url }}) received an **ACM SIGSOFT Distinguished Paper Award at ISSTA 2026**!
-- **2026.04** 🎉 Our paper [**Poirot**]({{ '/files/Poirot.pdf' | relative_url }}) has been accepted to **ISSTA 2026**!
+      <article class="news-entry">
+        <time datetime="2026-11">2026.11</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>published</span></div>
+          <p><a href="https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202611004?viewType=HTML"><strong>Engineering Construction of Trustworthy Agent Systems</strong></a> was published in <strong>Computing Magazine of the CCF</strong>.</p>
+        </div>
+      </article>
 
-### 2025
+      <article class="news-entry">
+        <time datetime="2026-10">2026.10</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/CoSafe-ICSE27.pdf' | relative_url }}"><strong>CoSafe</strong></a> has been accepted to <strong>ICSE 2027</strong>.</p>
+        </div>
+      </article>
 
-- **2025.12** 🎉 Our paper [**Understanding Performance Problems in CUDA Programs**]({{ '/files/fse2026-bi-cuda.pdf' | relative_url }}) has been accepted to **FSE 2026**!
-- **2025.12** 🏆 I received **Third Prize in the CCF Software Research Achievement Prototype Competition**.
-- **2025.11** 🎉 Our paper [**ExpertAD**]({{ '/files/aaai26-jiang-expertad.pdf' | relative_url }}) has been accepted to **AAAI 2026**!
-- **2025.09** 🎉 Our paper [**Argus**]({{ '/files/ase25-wang-argus.pdf' | relative_url }}) has been accepted to **ASE 2025**!
-- **2025.08** 🎉 Our paper [**ProfMal**]({{ '/files/ase25-huang-profmal.pdf' | relative_url }}) has been accepted to **ASE 2025**!
-- **2025.04** 🎉 Our paper [**RegTrieve**]({{ '/files/fse25-cao-regtrieve.pdf' | relative_url }}) has been accepted to **FSE 2025**!
-- **2025.03** 🎉 Our paper [**Structure-Aware, Diagnosis-Guided ECU Firmware Fuzzing**]({{ '/files/issta25-chen-ecufuzz.pdf' | relative_url }}) has been accepted to **ISSTA 2025**!
+      <article class="news-entry">
+        <time datetime="2026-10">2026.10</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--award">award</span><span>recognition</span></div>
+          <p>Received the <strong>National Scholarship</strong>.</p>
+        </div>
+      </article>
 
+      <article class="news-entry">
+        <time datetime="2026-09">2026.09</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--project">project</span><span>organization</span></div>
+          <p>Started <a href="https://github.com/AlloxOrg"><strong>AlloxOrg</strong></a>, an open-source organization for reliable AI-agent execution.</p>
+        </div>
+      </article>
+
+      <article class="news-entry">
+        <time datetime="2026-06">2026.06</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/tosem-huang-llm.pdf' | relative_url }}"><strong>Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain</strong></a> was accepted by <strong>TOSEM 2026</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry">
+        <time datetime="2026-06">2026.06</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/DynNPC.pdf' | relative_url }}"><strong>DynNPC</strong></a> was accepted by <strong>TOSEM 2026</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry">
+        <time datetime="2026-06">2026.06</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/metaSim-JoS.pdf' | relative_url }}"><strong>MetaSim</strong></a> was accepted by the <strong>Journal of Software</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry">
+        <time datetime="2026-06">2026.06</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--award">award</span><span>ISSTA 2026</span></div>
+          <p><a href="{{ '/files/Poirot.pdf' | relative_url }}"><strong>Poirot</strong></a> received an <strong>ACM SIGSOFT Distinguished Paper Award</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry">
+        <time datetime="2026-04">2026.04</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/Poirot.pdf' | relative_url }}"><strong>Poirot</strong></a> was accepted to <strong>ISSTA 2026</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-12">2025.12</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/fse2026-bi-cuda.pdf' | relative_url }}"><strong>Understanding Performance Problems in CUDA Programs</strong></a> was accepted to <strong>FSE 2026</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-12">2025.12</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--award">award</span><span>CCF</span></div>
+          <p>Received <strong>Third Prize in the CCF Software Research Achievement Prototype Competition</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-11">2025.11</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/aaai26-jiang-expertad.pdf' | relative_url }}"><strong>ExpertAD</strong></a> was accepted to <strong>AAAI 2026</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-09">2025.09</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/ase25-wang-argus.pdf' | relative_url }}"><strong>Argus</strong></a> was accepted to <strong>ASE 2025</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-08">2025.08</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/ase25-huang-profmal.pdf' | relative_url }}"><strong>ProfMal</strong></a> was accepted to <strong>ASE 2025</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-04">2025.04</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/fse25-cao-regtrieve.pdf' | relative_url }}"><strong>RegTrieve</strong></a> was accepted to <strong>FSE 2025</strong>.</p>
+        </div>
+      </article>
+
+      <article class="news-entry news-entry--older">
+        <time datetime="2025-03">2025.03</time>
+        <span class="news-entry__marker" aria-hidden="true">◆</span>
+        <div class="news-entry__content">
+          <div class="news-entry__meta"><span class="news-entry__tag news-entry__tag--paper">paper</span><span>accepted</span></div>
+          <p><a href="{{ '/files/issta25-chen-ecufuzz.pdf' | relative_url }}"><strong>Structure-Aware, Diagnosis-Guided ECU Firmware Fuzzing</strong></a> was accepted to <strong>ISSTA 2025</strong>.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="news-terminal__footer"><span class="news-terminal__prompt">$</span> 18 updates loaded <span class="news-terminal__cursor">▌</span></div>
+  </div>
 </div>
