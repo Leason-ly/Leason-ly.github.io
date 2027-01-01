@@ -57,6 +57,10 @@
         <email>{{ site.email }}</email>
         {% endif %}
 
+        {% if site.tagline %}
+        <p class="site-tagline">{{ site.tagline }}</p>
+        {% endif %}
+
         <br>
         <br>
         <div class="social-icons">
@@ -100,6 +104,18 @@
 
       </header>
       <section>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about-me">About</a>
+        <a href="#research-interests">Research</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#services">Services</a>
+        {% if site.cv_link %}
+        <a href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener">CV</a>
+        {% endif %}
+      </nav>
 
       {{ content }}
 

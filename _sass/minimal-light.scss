@@ -108,6 +108,27 @@ email {
     font-family: "Ubuntu Mono";
 }
 
+.site-tagline {
+    color: #666;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin: 0.75rem 0 0;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.9rem;
+    margin: 0 0 1.8rem;
+    padding: 0 0 0.7rem;
+    border-bottom: 1px solid #e6e6e6;
+    font-size: 0.9rem;
+}
+
+.site-nav a {
+    white-space: nowrap;
+}
+
 .icon-button i{
   background:none;
   color:white;
@@ -179,6 +200,10 @@ papertitle {
     papertitle {
     color:#eeeff0;
     }
+
+    .site-tagline { color: #b8bbc2; }
+
+    .site-nav { border-bottom-color: #3a3b45; }
 
 }
 

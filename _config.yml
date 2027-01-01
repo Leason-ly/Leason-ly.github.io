@@ -4,6 +4,7 @@ position: Ph.D. Student
 affiliation: Fudan University
 affiliation_link: https://www.fudan.edu.cn/en/
 email: ylu24@m.fudan.edu.cn
+tagline: Researching reliable AI agents and safer autonomous driving systems.
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -15,6 +16,7 @@ canonical: https://leason-ly.github.io/
 # If you don't need one of them, you may delete the corresponding line.
 orcid: https://orcid.org/0009-0008-1634-9721
 github_link: https://github.com/Leason-ly
+cv_link: ./assets/files/curriculum_vitae.pdf
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
