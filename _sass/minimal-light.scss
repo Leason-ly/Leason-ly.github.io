@@ -669,7 +669,7 @@ header .image.avatar {
 
 header .image.avatar img {
   width: 104px !important;
-  height: 128px;
+  height: 198px;
   object-fit: cover;
   padding: 0 !important;
   border-radius: 10px !important;
@@ -1172,6 +1172,7 @@ footer {
   .wrapper { padding: 0 16px; }
   header { grid-template-columns: 1fr; justify-items: center; text-align: center; padding-top: 22px; }
   header .image.avatar { grid-row: auto; margin-bottom: 0.8rem; }
+  header .image.avatar img { height: 150px; }
   header position, header autocolor, header email, header .site-location, header .site-tagline, header .social-icons { grid-column: 1; }
   header .site-tagline { max-width: 330px; }
   .header-research-panel { grid-column: 1; grid-row: auto; width: 100%; margin: 1rem 0 0; text-align: left; }
