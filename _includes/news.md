@@ -1,3 +1,5 @@
+<div id="news" class="news-section" markdown="1">
+
 ## 🔥 News
 
 <!-- Acceptance announcement dates: https://chenbihuan.github.io/
@@ -32,3 +34,5 @@
 - **2025.08** 🎉 Our paper [**ProfMal**]({{ '/files/ase25-huang-profmal.pdf' | relative_url }}) has been accepted to **ASE 2025**!
 - **2025.04** 🎉 Our paper [**RegTrieve**]({{ '/files/fse25-cao-regtrieve.pdf' | relative_url }}) has been accepted to **FSE 2025**!
 - **2025.03** 🎉 Our paper [**Structure-Aware, Diagnosis-Guided ECU Firmware Fuzzing**]({{ '/files/issta25-chen-ecufuzz.pdf' | relative_url }}) has been accepted to **ISSTA 2025**!
+
+</div>
