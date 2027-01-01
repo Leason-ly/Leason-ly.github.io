@@ -13,7 +13,7 @@
       <span class="terminal-dot terminal-dot--yellow"></span>
       <span class="terminal-dot terminal-dot--green"></span>
       <span class="news-terminal__command"><span class="news-terminal__prompt">&gt;_</span> const <strong>YouLu</strong> = new Terminal('research')</span>
-      <span class="news-terminal__clock">NEWS.FEED ▷ <span id="news-clock">LIVE</span> · IDLE</span>
+      <span class="news-terminal__clock">DEADLINE.CRUNCH ⚡ <span id="news-clock">--:--:--</span> ◉ IDLE</span>
     </div>
     <div class="news-terminal__session">
       <span>♟ <strong>YouLu</strong></span>
@@ -21,7 +21,7 @@
       <span>▰ ~/research/updates</span>
       <span class="news-terminal__session-spacer"></span>
       <span>⌁ -agents · -safety</span>
-      <span>◉ 77%</span>
+      <span>◉ 77% <i class="news-terminal__meter" aria-hidden="true"><b></b></i></span>
     </div>
 
     <div class="news-table" role="table" aria-label="Recent updates">
@@ -141,3 +141,15 @@
     <div class="news-terminal__footer"><span>&gt; find ./brain -type f -name "*.memory" | sort -r | head -18</span><em>// updates stay observable</em></div>
   </div>
 </div>
+
+<script>
+  (() => {
+    const clock = document.getElementById('news-clock');
+    if (!clock) return;
+    const tick = () => {
+      clock.textContent = new Date().toLocaleTimeString('en-GB', { hour12: false });
+    };
+    tick();
+    window.setInterval(tick, 1000);
+  })();
+</script>

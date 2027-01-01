@@ -1311,6 +1311,8 @@ footer {
 
 .news-terminal__session-spacer { flex: 1; }
 .news-terminal__session strong { color: #263442; }
+.news-terminal__meter { display: inline-block; width: 28px; height: 3px; margin-left: 0.25rem; vertical-align: middle; border-radius: 999px; background: #cbd5e1; }
+.news-terminal__meter b { display: block; width: 77%; height: 100%; border-radius: inherit; background: #34744e; }
 
 .news-terminal__body {
   padding: 0;
@@ -1319,7 +1321,15 @@ footer {
 
 .news-table {
   padding: 0 0.55rem;
+  max-height: 550px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
 }
+
+.news-table::-webkit-scrollbar { width: 6px; }
+.news-table::-webkit-scrollbar-track { background: transparent; }
+.news-table::-webkit-scrollbar-thumb { border-radius: 3px; background: #cbd5e1; }
 
 .news-table__header,
 .news-table__row {
@@ -1345,9 +1355,11 @@ footer {
   min-height: 57px;
   padding: 0.55rem 0.1rem;
   border-bottom: 1px dotted #cbd8e2;
+  transition: background 0.15s ease;
 }
 
 .news-table__row:last-child { border-bottom: 0; }
+.news-table__row:hover { background: rgba(203, 213, 225, 0.28); }
 .news-table__row > time { padding-top: 0.13rem; color: #a05c25; font-size: 0.78rem; white-space: nowrap; }
 .news-pid { padding-top: 0.13rem; color: #5c789c; font-size: 0.75rem; }
 
@@ -1426,8 +1438,13 @@ footer {
   .news-terminal__commandbar, .news-terminal__footer { border-color: #2a3948; background: #172235; color: #d8e1eb; }
   .news-terminal__session { border-color: #2a3948; background: #202d3a; color: #9aaabd; }
   .news-terminal__session strong { color: #e8edf4; }
+  .news-terminal__meter { background: #4c566a; }
+  .news-terminal__meter b { background: #a3be8c; }
   .news-table__header { border-color: #3a495a; color: #9aaabd; }
   .news-table__row { border-color: #3a495a; }
+  .news-table__row:hover { background: rgba(255, 255, 255, 0.05); }
+  .news-table { scrollbar-color: #4c566a transparent; }
+  .news-table::-webkit-scrollbar-thumb { background: #4c566a; }
   .news-table__row > time { color: #ebcb8b; }
   .news-pid { color: #9cc9ff; }
   .news-memory strong { color: #e8edf4; }
